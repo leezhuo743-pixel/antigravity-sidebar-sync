@@ -1,0 +1,9 @@
+{
+  "sync_mode": "full",
+  "max_answer_chars": 0,
+  "max_total_inject_chars": 40000,
+  "max_items_per_sync": 10,
+  "max_age_hours": 24,
+  "show_badge": true,
+  "language": "auto"
+}

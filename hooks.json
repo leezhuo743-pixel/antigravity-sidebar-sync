@@ -1,0 +1,18 @@
+{
+  "sidebar-sync-hook": {
+    "PreInvocation": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/sidebar_sync.py pre",
+        "timeout": 10
+      }
+    ],
+    "Stop": [
+      {
+        "type": "command",
+        "command": "python3 ./scripts/sidebar_sync.py stop",
+        "timeout": 10
+      }
+    ]
+  }
+}

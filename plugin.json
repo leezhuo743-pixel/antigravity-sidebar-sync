@@ -1,0 +1,14 @@
+{
+  "name": "sidebar-sync",
+  "displayName": "Sidebar Sync",
+  "description": "Automatically syncs Antigravity sidebar quote (@[Quote]) Q&A turns back into the main conversation context via native Stop and PreInvocation hooks. 100% local, zero dependencies.",
+  "version": "1.0.0",
+  "logo": "assets/logo.svg",
+  "author": "Oymmm",
+  "repository": "https://github.com/leezhuo743-pixel/antigravity-sidebar-sync",
+  "suggestedPrompts": [
+    "Continue our task incorporating what I just discussed in the sidebar",
+    "Check sidebar-sync status and recent synced sidebar Q&As",
+    "Configure sidebar-sync mode (full / summary / question_only)"
+  ]
+}
