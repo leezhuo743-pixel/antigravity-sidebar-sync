@@ -1,0 +1,17 @@
+# Runtime data & local configs (never commit user transcripts or queues)
+data/
+config.json
+*.jsonl
+*.tmp
+*.log
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# OS / Editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
